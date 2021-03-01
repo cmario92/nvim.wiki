@@ -16,5 +16,5 @@ nmap <silent> <A-Right> :wincmd l<CR>
 
 ## Folding
 Close fold
-To fold code, go to any method and execute following command −
-`zc`
+To fold code, go to any method and execute following command − `zc`
+To open fold use following command − `zo`
