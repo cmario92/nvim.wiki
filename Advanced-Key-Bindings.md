@@ -1,5 +1,7 @@
 # Advanced Key Bindings
 
+`<leader` - `,`
+
 ## Searching
 `<leader> ,` - Show Files in Project
 
