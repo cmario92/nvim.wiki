@@ -34,6 +34,7 @@
 `Ctrl + o`  - Jump back to the previous position
 
 `Ctrl + i` - Jump to the next position
+
 ----
 
 ## Cut / Paste
@@ -57,6 +58,20 @@
 
 ---- 
 
+## Search 
+
+`*` - Search **next occurrence** of current word
+
+`#` - Search **previous occurrence** of current word
+
+`/<expression>` - Search expression in **forward** direction
+
+`//` - Repeat **previous** forward search
+
+`n` - Find **next** occurrence. This is same and find next
+
+`N` - Find **previous** occurrence
+
 ## Panels
 Alt+arrow Navigation
 Alt+left arrow will go one window left, etc.
@@ -71,6 +86,10 @@ nmap <silent> <A-Right> :wincmd l<CR>
 ----
 
 ## Folding
-`zc` - To fold code, go to any method and execute following command
+`zc` - **Fold code**, go to any method and execute following command
 
-`zo` - To open fold use following command
+`zo` - **Open fold** use following command
+
+`zM` - **Close all** folds
+
+`zR` - **Unfold all** fold
