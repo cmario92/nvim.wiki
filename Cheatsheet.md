@@ -33,6 +33,12 @@ The lowercase variant considers a “word” to be what we intuitively see as on
 
 `b/B` - Move cursor to the **beginning** of the previous word
 
+`f` -  Moves the next occurrence of a specific character which lets you make big jumps within a line
+
+`t` -  Moves to right before a character(deleting everything to a character)
+
+Uppercase variants `F` and `T` do the same thing but backwards
+
 `:jumps` - view jump list
 
 `Ctrl + o`  - Jump back to the previous position
