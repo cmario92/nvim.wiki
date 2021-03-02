@@ -5,6 +5,8 @@
 
 `0` - Move cursor to the **beginning** of current line
 
+`^` - Moves to the first non-whitespace character of the line
+
 ----
 
 ## Editing
