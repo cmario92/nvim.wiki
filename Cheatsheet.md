@@ -45,7 +45,9 @@ Uppercase variants `F` and `T` do the same thing but backwards
 
 `Ctrl + i` - Jump to the next position
 
-`g;` to jump to last edit
+`:changes` - all the points in the current buffer where you have recently changed something.
+
+`g;` - to jump to last edit
 
 ----
 
