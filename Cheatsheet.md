@@ -23,11 +23,13 @@
 ----
 
 ## Code Jumps
-`w` - Move cursor to the **beginning** of the next word
+The lowercase variant considers a “word” to be what we intuitively see as one using delimiters like -, / or . to separate one word from another. The uppercase variant considers anything a word that is delimited by whitespace
 
-`e` - Move cursor to the **end** of the current word
+`w/W` - Move cursor to the **beginning** of the next word
 
-`b` - Move cursor to the **beginning** of the previous word
+`e/E` - Move cursor to the **end** of the current word
+
+`b/B` - Move cursor to the **beginning** of the previous word
 
 `:jumps` - view jump list
 
